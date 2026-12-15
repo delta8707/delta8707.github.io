@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝玉与袭人的云雨描写_红楼梦第六回解析_曹雪芹人物关系</title>
+<meta name="description" content="深入解析宝玉与袭人的云雨描写：从红楼梦第六回初试云雨的原文细节，看曹雪芹如何借一次含蓄笔法交代宝玉成长、袭人身份与贾府人情秩序。">
+<meta name="keywords" content="宝玉与袭人的云雨描写,红楼梦第六回,初试云雨,曹雪芹,袭人,贾宝玉">
+<meta name="author" content="红学细读馆">
+<meta property="og:title" content="宝玉与袭人的云雨描写_红楼梦第六回解析">
+<meta property="og:description" content="以文本细读方式解析宝玉与袭人的云雨描写，梳理原文写法、人物心理与叙事功能。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1f2430;
+  --ink-soft:#3d4657;
+  --muted:#5d6678;
+  --brand:#7b2d3f;
+  --brand-deep:#5a1e2c;
+  --brand-light:#f3e6e9;
+  --accent:#c9973f;
+  --bg:#faf7f5;
+  --card:#ffffff;
+  --line:#e6dedb;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.04em;color:var(--brand-deep);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{font-size:.95rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;}
+.nav a:hover{border-bottom-color:var(--accent);text-decoration:none;}
+.search-box{display:flex;align-items:center;gap:.4rem;}
+.search-box input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(123,45,63,.12);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(110deg,rgba(42,18,26,.92),rgba(90,30,44,.72) 55%,rgba(31,36,48,.55)),
+    url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero-inner{padding:5.5rem 0 4.5rem;max-width:760px;}
+.hero .eyebrow{letter-spacing:.28em;font-size:.78rem;color:#f0d9b5;margin:0 0 1rem;}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero p{font-size:1.02rem;color:#f4ecec;margin:0 0 1.6rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.65rem 1.3rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#231a10;font-weight:700;}
+.btn-primary:hover{background:#dcae5b;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px);}
+
+/* sections */
+section{padding:3.4rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);
+  border-left:5px solid var(--accent);padding-left:.75rem;line-height:1.4;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.98rem;}
+.alt{background:#fff;}
+.alt-line{border-top:1px solid var(--line);}
+
+.grid{display:grid;gap:1.5rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,36,48,.14);}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light);}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.05);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(90,30,44,.9);color:#fff;
+  font-size:.72rem;padding:.16rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.5;color:var(--ink);}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted);}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fbf8f7;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .75rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.quote-box{
+  background:linear-gradient(180deg,#fff,rgba(243,230,233,.5));
+  border-left:5px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.quote-box p{margin:0 0 .7rem;font-size:1rem;color:var(--ink-soft);}
+.quote-box cite{font-style:normal;color:var(--muted);font-size:.88rem;}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;text-align:center;}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* filter tabs */
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.tab:hover{border-color:var(--brand);color:var(--brand);}
+.tab.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.no-result{padding:1.5rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-family:inherit;
+  font-size:1rem;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .icon{color:var(--accent);font-weight:700;transition:transform .25s;}
+.faq-item.open .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;color:var(--muted);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+
+/* list */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.05rem;}
+.timeline p{margin:0;font-size:.93rem;color:var(--muted);}
+
+/* sidebar layout */
+.split{display:grid;grid-template-columns:1.9fr 1fr;gap:2rem;align-items:start;}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;box-shadow:var(--shadow);}
+.aside-card h3{margin:0 0 .7rem;font-size:1.02rem;color:var(--brand-deep);}
+.aside-card ul{margin:0;padding-left:1.1rem;font-size:.93rem;color:var(--muted);}
+.aside-card li{margin-bottom:.45rem;}
+.share-row{display:flex;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+
+/* footer */
+.site-footer{background:var(--ink);color:#d8dbe2;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b9bfcb;margin:.25rem 0;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer a{color:#e8c98d;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#98a0ae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(90,30,44,.35);z-index:60;
+}
+.to-top.show{display:block;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,22,28,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);}
+.modal p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem;}
+.modal label{display:block;font-size:.88rem;color:var(--ink-soft);margin-bottom:.3rem;}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.55rem .7rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;
+  font-size:.92rem;margin-bottom:.9rem;background:#fbf9f8;color:var(--ink);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .header-inner{flex-wrap:wrap;}
+  .nav-toggle{display:inline-block;}
+  .nav{flex-basis:100%;order:3;display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:0;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;}
+  .nav li{border-bottom:1px solid var(--line);}
+  .nav a{display:block;padding:.7rem 0;}
+  .search-box{order:2;}
+  .search-box input{width:8.5rem;}
+  .hero-inner{padding:3.6rem 0 3rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">宝玉与袭人的<span>云雨描写</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav">☰ 目录</button>
+    <nav class="nav" id="mainnav" aria-label="页内导航">
+      <ul>
+        <li><a href="#overview">文本概览</a></li>
+        <li><a href="#scene">初试云雨</a></li>
+        <li><a href="#characters">人物细读</a></li>
+        <li><a href="#study">解析视角</a></li>
+        <li><a href="#news">红学动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input id="siteSearch" type="search" placeholder="搜索本页专题" aria-label="搜索本页专题">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">红楼梦文本细读 · 第六回</p>
+      <h1>宝玉与袭人的云雨描写：一次含蓄笔法背后的叙事分寸</h1>
+      <p>《红楼梦》第六回“贾宝玉初试云雨情”，曹雪芹只用了极短的一段文字，便完成了对宝玉成长阶段、袭人身份位置以及荣国府内部秩序的交代。本页以宝玉与袭人的云雨描写为线索，逐层拆解原文写法、人物心理与它在整部小说中的功能。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#scene">进入原文细读</a>
+        <a class="btn btn-ghost" href="#study">查看解析视角</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>文本概览：为什么这一段值得反复读</h2>
+        <p>宝玉与袭人的云雨描写并不铺陈感官，而是把重点落在“从此”二字之后的关系变化上。它的价值不在猎奇，而在于用最经济的笔墨完成多重叙事任务。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>在整部《红楼梦》里，涉及宝玉与袭人的云雨描写只有这一处正面叙述。它出现在宝玉梦游太虚幻境之后，警幻所授之事尚未散去，醒来时袭人为他整理衣裤，发现异样，随后有了那段被后世读者反复讨论的文字。曹雪芹没有写身体的细节，也没有用情欲的形容词堆叠，而是以“素亦与别个不同”与“今便如此，亦不为越礼”两句心理判断收束，把一段可能滑向俗套的情节拉回人物关系与制度伦理的层面。</p>
+          <p>正因为写得节制，宝玉与袭人的云雨描写才成为理解袭人位置的关键。她是贾母拨给宝玉的大丫鬟，是宝玉身边最贴身、最稳妥的存在；而“初试云雨”之后，袭人在宝玉生活中的角色从服侍者向更复杂的“自己人”偏移。这一偏移既带来亲近，也埋下日后她处处为宝玉“周全”却屡屡引来非议的伏笔。阅读这一段，需要同时留意原文的省略、人物的自处方式，以及作者对丫鬟群体处境的同情。</p>
+          <p>从叙事节奏看，这一段紧接刘姥姥进荣国府之前的铺垫，篇幅短促，像一次必要的转场。它交代了宝玉的身体与心理已经越过少年门槛，也为后文袭人进言、宝玉挨打、抄检大观园等一系列情节提供了情感与身份的前提。换言之，宝玉与袭人的云雨描写不是孤立的风月笔墨，而是全书人物关系网里的一根结绳。</p>
+        </div>
+        <aside class="aside-card">
+          <h3>本页阅读提示</h3>
+          <ul>
+            <li>原文出自《红楼梦》第六回，回目含“贾宝玉初试云雨情”。</li>
+            <li>建议对照脂评本与程高本，留意删改处。</li>
+            <li>讨论时宜区分文本事实与后人演绎。</li>
+            <li>关注“不为越礼”一句的制度含义。</li>
+          </ul>
+          <div class="share-row">
+            <button class="mini-btn" id="copyLink" type="button">复制本页链接</button>
+            <button class="mini-btn" id="likeTop" type="button">♡ 点赞 <span id="likeTopNum">0</span></button>
+          </div>
+        </aside>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1</b><span>正面叙述段落</span></div>
+        <div class="stat"><b>第六回</b><span>所属回目</span></div>
+        <div class="stat"><b>两句</b><span>关键心理判断</span></div>
+        <div class="stat"><b>0</b><span>露骨描写</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>初试云雨：原文是怎么写的</h2>
+        <p>把关键句放回上下文，才能看清曹雪芹的省略艺术。以下引文为通行本示意，重点在语意与顺序，读者可自行核对版本。</p>
+      </div>
+      <div class="quote-box">
+        <p>袭人伸手与他系裤带时，不觉伸手至大腿处，只觉冰凉一片沾湿，唬的忙退出手来，问是怎么了。宝玉红涨了脸，把他的手一捻。袭人本是个聪明女子，年纪本又比宝玉大两岁，近来也渐通人事，今见宝玉如此光景，心中便觉察一半了，不觉也羞的红涨了脸面，不敢再问。仍旧理好衣裳，遂至贾母处来，胡乱吃毕了饭，过来伺候宝玉。</p>
+        <p>宝玉亦素喜袭人柔媚娇俏，遂强袭人同领警幻所训云雨之事。袭人素知贾母已将自己与了宝玉的，今便如此，亦不为越礼，遂和宝玉偷试一番，幸得无人撞见。自此宝玉视袭人更比别个不同，袭人待宝玉更为尽心。</p>
+        <cite>——通行本《红楼梦》第六回节选，用于文本分析</cite>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="夜色中的书案与烛光，象征红楼梦第六回宝玉与袭人云雨描写的含蓄书写">
+            <span class="tag">写法观察</span>
+          </div>
+          <div class="card-body">
+            <h3>以“遮”写“露”：感官细节让位于关系变化</h3>
+            <p>宝玉与袭人的云雨描写没有一句直写身体，作者把镜头停在“系裤带”“冰凉一片沾湿”这些日常动作上，真正用力的地方是事后关系的变化。“自此宝玉视袭人更比别个不同”一句，才是这一段的落点。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-id="s1">♡ <span>12</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=60" alt="线装古籍书页特写，对应红楼梦原文对宝玉与袭人云雨描写的版本差异">
+            <span class="tag">版本比对</span>
+          </div>
+          <div class="card-body">
+            <h3>脂评本与通行本：删改之间的分寸感</h3>
+            <p>不同版本在“偷试一番”前后的措辞略有出入，脂评本保留的批语提示了作者对袭人的复杂态度。比对版本并非猎奇，而是为了确认这段话在原文结构中究竟承担了多少信息量。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-id="s2">♡ <span>9</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=60" alt="图书馆书架走廊，寓意红楼梦人物关系研究让宝玉与袭人的云雨描写获得系统解读">
+            <span class="tag">结构功能</span>
+          </div>
+          <div class="card-body">
+            <h3>承上启下的转场：从太虚幻境到现实贾府</h3>
+            <p>第五回梦境铺陈情欲之理，第六回立刻以现实中的一次私下相处收束。宝玉与袭人的云雨描写，把太虚幻境的抽象训诫落到具体人事上，使全书由神话框架转入日常叙事。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn" type="button" data-id="s3">♡ <span>7</span></button>
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters" class="alt alt-line">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>人物细读：宝玉与袭人各自的处境</h2>
+        <p>同一段文字，对宝玉是成长的标记，对袭人却是身份的重新确认。读懂两个人不同的算盘，才能理解这段描写的重量。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>宝玉：被推着越过的门槛</h3>
+            <p>在宝玉与袭人的云雨描写中，宝玉处于被动与主动之间。他先“红涨了脸”，又在袭人面前“强”她同领警幻所训之事，动作里带着少年人的羞怯与任性。作者并不回避他的情欲，但更强调这种情欲仍带有梦境余温，尚未经过现实伦理的打磨。</p>
+            <p>值得注意的是，作者用“素喜袭人柔媚娇俏”来解释他的动念，这与后文宝玉对黛玉的郑重、对晴雯的怜惜形成对照。对宝玉而言，与袭人的亲近里含有依赖与习惯的成分，并不等同于他理想化的情感表达。这一区分，是理解贾宝玉情感结构的重要入口。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>袭人：在“不为越礼”与“尽心”之间</h3>
+            <p>袭人的心理活动是整段中最具信息量的部分。“素知贾母已将自己与了宝玉”是她的依据，“亦不为越礼”是她的自我说服。作为大丫鬟，她既受制度约束，也在制度缝隙中争取自己的位置。宝玉与袭人的云雨描写之所以耐读，正因为它没有把她写成单纯的顺从者，而是写出了判断与权衡。</p>
+            <p>“袭人待宝玉更为尽心”一句尤其含蓄。这份尽心在此后表现为劝谏、遮掩、奔走，也表现为她对宝玉身边其他丫鬟的警惕。后文“贤袭人娇嗔箴宝玉”与“抄检大观园”等情节中袭人的作为，都可以回溯到这一夜之后她所承担的心理位置。</p>
+          </div>
+        </article>
+      </div>
+      <div class="quote-box" style="margin-top:1.8rem">
+        <p>宝玉与袭人的云雨描写之所以在红学讨论中经久不衰，并非因为题材敏感，而是因为曹雪芹把一段私人情境写成了制度的缩影：谁有资格，谁在判断，谁来承担后果，都在这寥寥数行里有了眉目。</p>
+        <cite>——本页编辑按</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="study">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>解析视角：多个角度读同一段文字</h2>
+        <p>以下专题卡片可按视角筛选。关键词密度控制在各卡片叙述之中，便于检索与对照。</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="解析视角筛选">
+        <button class="tab active" data-filter="all" type="button">全部视角</button>
+        <button class="tab" data-filter="narr" type="button">叙事学</button>
+        <button class="tab" data-filter="char" type="button">人物论</button>
+        <button class="tab" data-filter="culture" type="button">礼俗文化</button>
+        <button class="tab" data-filter="compare" type="button">版本比较</button>
+      </div>
+      <div class="grid grid-3" id="filterGrid">
+        <article class="card" data-cat="narr">
+          <div class="card-body">
+            <h3>叙事学：省略处的信息密度</h3>
+            <p>宝玉与袭人的云雨描写以省略换取向心力。“偷试一番，幸得无人撞见”八字，既交代了行为的隐秘性，也预先埋下了“无人撞见”这一偶然条件在后续情节中的脆弱性。省略处的空白，恰恰是读者参与解释的空间。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="char">
+          <div class="card-body">
+            <h3>人物论：袭人的“贤”从何而来</h3>
+            <p>袭人之“贤”不是天生的标签，而是在宝玉与袭人的云雨描写之后被逐步塑造的。她需要在宝玉、王夫人、贾母之间维持一种平衡，这份平衡感让她的每一次选择都带着现实考量，也使她的形象比简单的善恶二分更复杂。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="culture">
+          <div class="card-body">
+            <h3>礼俗文化：“与了宝玉”意味着什么</h3>
+            <p>贾母把袭人“与了宝玉”，在清代世族家庭中属于对贴身丫鬟的指派安排。袭人以“不为越礼”自解，反映的是丫鬟群体在礼法边缘的生存逻辑：她们既是主人身体秩序的维护者，也是这套秩序的承受者。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="compare">
+          <div class="card-body">
+            <h3>版本比较：删改中的态度</h3>
+            <p>不同版本对宝玉与袭人的云雨描写处理宽严不一，有的文字更简净，有的保留更多心理层次。这些差异常被用来讨论抄本流传中的取舍，也能帮助读者辨明哪些内容是人物性格的必要交代。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="char">
+          <div class="card-body">
+            <h3>人物论：宝玉为何“更比别个不同”</h3>
+            <p>“更比别个不同”是宝玉的态度，也是作者对读者的一次提示。它预示了袭人在怡红院中特殊而尴尬的地位：既是宝玉最信任的人，又必须扮演约束者，这双重身份让她在后文屡屡处于两难。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="narr">
+          <div class="card-body">
+            <h3>叙事学：第六回的节奏与转场</h3>
+            <p>第六回前半紧接宝玉与袭人的云雨描写，后半转入刘姥姥进荣国府的市井视角。雅与俗、内宅与外客，在同一回中并置，形成鲜明对照，也把贾府的物质秩序与家计隐忧一并带到读者眼前。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" style="display:none">没有匹配到该视角的专题卡片，请尝试其他分类。</p>
+    </div>
+  </section>
+
+  <section id="news" class="alt alt-line">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>红学动态与延伸阅读</h2>
+        <p>围绕宝玉与袭人的云雨描写，近期值得关注的研究、讲座与文献整理信息（本栏为专题资讯示例）。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <h3>脂评本第六回批语再讨论</h3>
+            <p>研究者围绕脂批中对袭人的评价重新梳理线索，指出批语与正文在情感倾向上的微妙差别，提醒读者不要把批语等同于作者意图。相关讨论把宝玉与袭人的云雨描写放回抄本流传的语境中审视。</p>
+          </li>
+          <li>
+            <h3>丫鬟群体与世族家规专题讲读</h3>
+            <p>讲读活动从“袭人素知贾母已将自己与了宝玉”出发，讨论清代大族中贴身丫鬟的指派、身份与出路，以宝玉与袭人的云雨描写为切入点，串联晴雯、鸳鸯等人物。</p>
+          </li>
+          <li>
+            <h3>叙事伦理课程：含蓄笔法的当代意义</h3>
+            <p>高校文学课程以第六回为案例，分析含蓄叙述如何在避免直露的同时保留心理真实。授课者认为，宝玉与袭人的云雨描写体现了古典小说节制表达的传统。</p>
+          </li>
+          <li>
+            <h3>数字人文项目：人物关系网络可视化</h3>
+            <p>项目团队将前八十回人物共现关系制成图谱，宝玉与袭人的云雨描写所在的第六回成为图中一个高权重节点，显示这一情节在关系网络中的枢纽位置。</p>
+          </li>
+        </ol>
+        <aside class="aside-card">
+          <h3>延伸书目</h3>
+          <ul>
+            <li>《红楼梦》第六回通行本与脂评本对照阅读</li>
+            <li>清代世族家庭丫鬟制度相关史料整理</li>
+            <li>古典小说含蓄叙述与叙事伦理研究</li>
+            <li>红楼梦人物关系图谱研究综述</li>
+          </ul>
+          <div class="share-row">
+            <button class="mini-btn" id="shareBtn" type="button">分享专题</button>
+            <button class="mini-btn" id="submitBtn" type="button">投稿纠错</button>
+          </div>
+          <p style="font-size:.85rem;color:var(--muted);margin:.9rem 0 0">欢迎指出版本核对中的错漏，稿件经编辑审读后会在专题更新记录中标注。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于宝玉与袭人的云雨描写，读者提问最集中的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">《红楼梦》第六回这段文字是否属于删节对象？<span class="icon">+</span></button>
+          <div class="faq-a"><p>不同版本在措辞上有简繁之别，但学者普遍认为该情节属于原书结构的一部分。宝玉与袭人的云雨描写承担了交代人物关系与宝玉成长阶段的功能，删去之后会导致后文袭人进言等情节缺少前提，因此不宜简单视为可有可无的笔墨。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">“亦不为越礼”应如何理解？<span class="icon">+</span></button>
+          <div class="faq-a"><p>这是袭人基于自身身份作出的判断：她由贾母指派服侍宝玉，在主家默许的范围内行事。这句话反映的是丫鬟对礼法边界的现实把握，也透出她在无自主权的处境中所能做的最小自我辩护。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">这段描写是否说明宝玉与袭人感情深厚？<span class="icon">+</span></button>
+          <div class="faq-a"><p>可以说明二人关系更为亲近，但亲近不等于对等。宝玉与袭人的云雨描写之后，宝玉更依赖袭人的照料，袭人则更尽心于约束与周全，两人的关系始终处在主仆框架内，这是理解他们后续互动的前提。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么作者写得如此简短？<span class="icon">+</span></button>
+          <div class="faq-a"><p>简短是古典小说叙事节制的体现，也是这部书本身的笔法选择。作者更关心这一段在全书中的位置与后果，而非具体场景。宝玉与袭人的云雨描写因此以极少文字换取极大的解释空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">阅读这段时应避免什么误解？<span class="icon">+</span></button>
+          <div class="faq-a"><p>应避免把它当作猎奇材料，也不必用现代情感观念直接套用。把宝玉与袭人的云雨描写放回清代世族家庭结构与抄本流传背景中，才能看清文本真正关心的内容：人物处境与叙事分寸。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>宝玉与袭人的云雨描写</h3>
+        <p>以《红楼梦》第六回为核心的中文文本细读专题，关注原文写法、人物心理与叙事功能，提供可核对的引文与延伸书目。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#overview">文本概览</a></li>
+          <li><a href="#scene">初试云雨</a></li>
+          <li><a href="#characters">人物细读</a></li>
+          <li><a href="#study">解析视角</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li>引文供阅读分析使用</li>
+          <li>版本比对请核对原书</li>
+          <li>投稿纠错见资讯栏目</li>
+          <li>专题内容持续更新</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红学细读馆 · 宝玉与袭人的云雨描写专题</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <h3 id="submitTitle">投稿与纠错</h3>
+    <p>若发现引文、版本信息或叙述有误，请在此说明，编辑会核对后处理。</p>
+    <label for="submitType">类型</label>
+    <select id="submitType">
+      <option>引文核对</option>
+      <option>版本信息补充</option>
+      <option>解析观点商榷</option>
+      <option>其他建议</option>
+    </select>
+    <label for="submitText">具体内容</label>
+    <textarea id="submitText" rows="4" placeholder="请写明回目、段落与需要核对之处"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="submitCancel" style="border-color:var(--line);color:var(--ink-soft)">取消</button>
+      <button class="btn btn-primary" type="button" id="submitOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "宝玉与袭人的云雨描写",
+  "url": "https://example.org/hongloumeng-liuhui",
+  "description": "《红楼梦》第六回宝玉与袭人的云雨描写文本细读专题，梳理原文写法、人物心理与叙事功能。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "红学细读馆"
+  },
+  "about": [
+    {"@type":"Book","name":"红楼梦","author":{"@type":"Person","name":"曹雪芹"}},
+    {"@type":"Person","name":"贾宝玉"},
+    {"@type":"Person","name":"袭人"}
+  ],
+  "dateModified": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  // mobile nav toggle
+  var navToggle=document.querySelector('.nav-toggle');
+  var nav=document.getElementById('mainnav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  // toast helper
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');span.textContent=n-1;btn.firstChild.nodeValue='♡ ';
+      }else{
+        btn.classList.add('active');span.textContent=n+1;btn.firstChild.nodeValue='♥ ';
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+  var likeTop=document.getElementById('likeTop'),likeTopNum=document.getElementById('likeTopNum');
+  var topLiked=false;
+  likeTop.addEventListener('click',function(){
+    var n=parseInt(likeTopNum.textContent,10)||0;
+    if(topLiked){topLiked=false;likeTopNum.textContent=n-1;likeTop.classList.remove('active');likeTop.firstChild.nodeValue='♡ 点赞 ';}
+    else{topLiked=true;likeTopNum.textContent=n+1;likeTop.classList.add('active');likeTop.firstChild.nodeValue='♥ 点赞 ';showToast('已为专题点赞');}
+  });
+
+  // favorite toggle
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');btn.textContent='☆ 收藏';showToast('已取消收藏');
+      }else{
+        btn.classList.add('active');btn.textContent='★ 已收藏';showToast('已加入收藏');
+      }
+    });
+  });
+
+  // copy link
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // share tip
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }
+    showToast('可将本页链接分享给同好，讨论请注明回目');
+  });
+
+  // filter tabs
+  var tabs=document.querySelectorAll('.tab');
+  var cards=document.querySelectorAll('#filterGrid .card');
+  var noResult=document.getElementById('noResult');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');});
+      tab.classList.add('active');
+      var f=tab.getAttribute('data-filter'),count=0;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.getAttribute('data-cat')===f);
+        c.style.display=show?'flex':'none';
+        if(show)count++;
+      });
+      noResult.style.display=count?'none':'block';
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // search filter over cards & faq
+  var search=document.getElementById('siteSearch');
+  search.addEventListener('input',function(){
+    var kw=search.value.trim();
+    var matchCount=0;
+    document.querySelectorAll('#filterGrid .card').forEach(function(c){
+      var txt=c.textContent;
+      var hit=!kw||txt.indexOf(kw)>-1;
+      c.style.display=hit?'flex':'none';
+      if(hit)matchCount++;
+    });
+    var visibleCat='all';
+    tabs.forEach(function(t){if(t.classList.contains('active'))visibleCat=t.getAttribute('data-filter');});
+    noResult.style.display=(matchCount===0&&kw)?'block':'none';
+    if(kw){
+      noResult.textContent='没有找到与“'+kw+'”相关的专题内容，请尝试其他关键词。';
+    }
+    document.querySelectorAll('.faq-item').forEach(function(item){
+      var hit=!kw||item.textContent.indexOf(kw)>-1;
+      item.style.display=hit?'block':'none';
+    });
+  });
+
+  // submit modal
+  var mask=document.getElementById('submitMask');
+  document.getElementById('submitBtn').addEventListener('click',function(){mask.classList.add('show');});
+  document.getElementById('submitCancel').addEventListener('click',function(){mask.classList.remove('show');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('show');});
+  document.getElementById('submitOk').addEventListener('click',function(){
+    var txt=document.getElementById('submitText').value.trim();
+    if(!txt){showToast('请先填写具体内容');return;}
+    mask.classList.remove('show');
+    document.getElementById('submitText').value='';
+    showToast('已收到投稿，编辑核对后会更新专题');
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
